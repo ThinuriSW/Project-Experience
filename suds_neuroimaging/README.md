@@ -10,14 +10,14 @@ Following brain trajectories over time to understand neurodegenerative disease.
 
 | Material | Open |
 | :--- | :--- |
-| Research poster | [View poster · PNG](https://github.com/user-attachments/assets/e7973ebb-e827-4408-a3be-9745f62d480d) |
+| Research poster | [View poster · PNG](https://raw.githubusercontent.com/ThinuriSW/Project-Experience/main/suds_neuroimaging/SUDS%20Poster.png) |
 | Research report | [Read report · PDF](https://github.com/user-attachments/files/34382657/SUDS_Report.pdf) |
 | Trajectory maps | [View figure · PNG](https://github.com/user-attachments/assets/8998b9fc-fba0-4bb5-9e85-abba3505f20d) |
 | Acceleration classes | [View figure · PNG](https://github.com/user-attachments/assets/ecd367d4-8773-4298-b129-a15da602acab) |
 
 ## 🖼️ Poster
 
-[![SUDS research poster](https://github.com/user-attachments/assets/e7973ebb-e827-4408-a3be-9745f62d480d)](https://github.com/user-attachments/assets/e7973ebb-e827-4408-a3be-9745f62d480d)
+[![SUDS research poster](https://raw.githubusercontent.com/ThinuriSW/Project-Experience/main/suds_neuroimaging/SUDS%20Poster.png)](https://github.com/user-attachments/assets/e7973ebb-e827-4408-a3be-9745f62d480d)
 
 **The project at a glance.** My SUDS poster brings together the motivation, MRI preprocessing, nonlinear trajectory model, and example brain maps. Click the poster to open it at full size.
 
